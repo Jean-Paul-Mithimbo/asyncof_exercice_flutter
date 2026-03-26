@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269358713399",
+    "project_id": "asyncof-2f954",
+    "storage_bucket": "asyncof-2f954.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269358713399:android:8b035687edacf4c1238db2",
+        "android_client_info": {
+          "package_name": "com.example.asycof"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-dhMLX-u78N-RZwhsbJT2AQAEIX3_B7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
