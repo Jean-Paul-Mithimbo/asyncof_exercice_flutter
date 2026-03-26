@@ -74,7 +74,7 @@ class _AddEventPageState extends State<AddEventPage> {
                     DropdownMenuItem(value: 'partner', child: Text("partner show"))
                   ],
                   decoration: const InputDecoration(border: OutlineInputBorder()),
-                  value: selectedConfType,
+                  initialValue: selectedConfType,
                   onChanged: (value) {
                     setState(() {
                       selectedConfType = value!;
@@ -127,7 +127,7 @@ class _AddEventPageState extends State<AddEventPage> {
                         'date':selectedConfDate,
                         'subject': confName,
                         'type':selectedConfType,
-                        'avatar':'lior'
+                        'avatar':'a'
                       }
                     );
                   }

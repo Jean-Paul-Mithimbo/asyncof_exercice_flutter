@@ -36,7 +36,7 @@ class HomePage extends StatelessWidget {
             onPressed: () {
               Navigator.push(
                 context,
-                PageRouteBuilder(pageBuilder: (_, __, ___) => const EventPage()),
+                PageRouteBuilder(pageBuilder: (_, _, _) => const EventPage()),
               );
             },
             style: const ButtonStyle(

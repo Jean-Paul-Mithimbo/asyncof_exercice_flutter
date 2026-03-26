@@ -25,7 +25,7 @@ class MyApp extends StatefulWidget {
 class _MyAppState extends State<MyApp> {
   // changement index page  bottom navigationbar
   int _currentIndex=0;
-  setCurrentIndex(int index){
+  void setCurrentIndex(int index){
     setState(() {
       _currentIndex=index;
     });
